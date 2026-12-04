@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+# 글쓰기 관리 화면은 검색에 나오지 않게 해 주세요.
+Disallow: /admin/
+
+# 공개 주소는 build_site.js 맨 위 SITE_URL_SETTING 한 곳에서 바꾸면 dist에 자동으로 채워져요.
+Sitemap: [배포 후 입력]/sitemap.xml

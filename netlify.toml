@@ -1,0 +1,4 @@
+# Netlify 설정: 올릴 때마다 build_site.js로 소식 페이지를 만들고 dist 폴더를 공개해요.
+[build]
+  command = "node build_site.js"
+  publish = "dist"
